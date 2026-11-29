@@ -6,10 +6,10 @@ Undergraduate research at the Welding Research Laboratory (COEME/DAMEC), UTFPR, 
 
 ## What I designed
 
-- **Base plate** and **table support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting.
+- **Base plate**, **table support** and **substrate support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting.
 - **Glass panel**: 425 × 350 × 5 mm, with five Ø10 mm holes, placed on the table support.
 - **Top plate**: 750 × 750 mm, with a central opening and two slots (flat pattern).
-- **Final assembly**: the new parts placed on the existing motion system (linear guides, 20 mm lead screws and NEMA 34 motors).
+- **Final assembly** of a machine of about 600 × 600 × 1500 mm with a 400 × 400 × 400 mm work volume: the new parts placed on the existing motion system (linear guides, 20 mm lead screws and NEMA 34 motors).
 
 The steel drawings use general tolerances to ABNT NBR ISO 2768 class mk and surface roughness N7 (ABNT NBR ISO 1302), in first angle projection.
 
@@ -21,9 +21,11 @@ The steel drawings use general tolerances to ABNT NBR ISO 2768 class mk and surf
 |---|---|
 | ![Drawing of the base plate](images/base.png) | ![Drawing of the table support](images/table-support.png) |
 
-Flat patterns in [`dxf/`](dxf/), the outlines used for cutting:
+Flat patterns in [`dxf/`](dxf/), the outlines used for cutting, drawn to the same scale:
 
-![Flat patterns of the base plate, table support and top plate](images/flat-patterns.png)
+![Flat patterns of the base plate, table support, substrate support and top plate, to the same scale](images/flat-patterns.png)
+
+The substrate support has two versions in the files: the drawing shows a 425 × 350 mm plate with five Ø10 mm holes, the same outline as the glass panel, and the flat pattern is a 465 × 390 mm plate with four Ø10 mm holes. Check which one applies before cutting.
 
 ## Final assembly
 
@@ -36,9 +38,11 @@ The new parts placed on the existing machine: aluminium profile frame, linear gu
 ```
 drawings/base.pdf                  base plate, 6 mm steel
 drawings/table-support.pdf         table support, 6 mm steel
+drawings/substrate-support.pdf     substrate support, 6 mm steel (425 x 350 mm version)
 drawings/glass-panel.pdf           glass panel
 dxf/base-flat.dxf                  flat pattern of the base plate
 dxf/table-support-flat.dxf         flat pattern of the table support
+dxf/substrate-support-flat.dxf     flat pattern of the substrate support (465 x 390 mm version)
 dxf/top-plate-flat.dxf             flat pattern of the top plate
 images/                            figures used in this README
 ```
