@@ -1,26 +1,35 @@
 # WAAM Prototype: CAD of the Adaptations
 
-<p align="center"><img src="images/assembly.png" alt="Final assembly of the WAAM prototype in SolidWorks" width="380"></p>
+![Final assembly of the WAAM prototype in SolidWorks](images/assembly-iso.png)
 
 Undergraduate research at the Welding Research Laboratory (COEME/DAMEC), UTFPR, on a wire arc additive manufacturing (WAAM) prototype (August 2025 to July 2026). The motion system of the machine already existed in the laboratory. My part was the CAD of the adaptations needed to turn it into a WAAM station and their integration with that existing system.
 
 ## What I designed
 
 - **Base plate** and **table support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting.
-- **Glass panel**: 425 × 350 × 5 mm, with five Ø10 mm holes.
+- **Glass panel**: 425 × 350 × 5 mm, with five Ø10 mm holes, placed on the table support.
+- **Top plate**: 750 × 750 mm, with a central opening and two slots (flat pattern).
 - **Final assembly**: the new parts placed on the existing motion system (linear guides, 20 mm lead screws and NEMA 34 motors).
 
 The steel drawings use general tolerances to ABNT NBR ISO 2768 class mk and surface roughness N7 (ABNT NBR ISO 1302), in first angle projection.
 
 ## Parts
 
-![3D models of the base plate, table support and glass panel](images/parts-3d.png)
+![3D models of the base plate, table support, glass panel and top plate](images/parts-3d.png)
 
 | Base plate drawing | Table support drawing |
 |---|---|
 | ![Drawing of the base plate](images/base.png) | ![Drawing of the table support](images/table-support.png) |
 
-The flat patterns in [`dxf/`](dxf/) are the cutting outlines: the base plate is 750 x 750 mm and the table support is 519 x 534 mm.
+Flat patterns in [`dxf/`](dxf/), the outlines used for cutting:
+
+![Flat patterns of the base plate, table support and top plate](images/flat-patterns.png)
+
+## Final assembly
+
+The new parts placed on the existing machine: aluminium profile frame, linear guides and lead screws on the three axes, NEMA 34 motors. The table support carries the glass panel and moves on the vertical axis.
+
+<p align="center"><img src="images/assembly-front.png" alt="Front view of the assembly" width="420"></p>
 
 ## Repository contents
 
@@ -30,6 +39,7 @@ drawings/table-support.pdf         table support, 6 mm steel
 drawings/glass-panel.pdf           glass panel
 dxf/base-flat.dxf                  flat pattern of the base plate
 dxf/table-support-flat.dxf         flat pattern of the table support
+dxf/top-plate-flat.dxf             flat pattern of the top plate
 images/                            figures used in this README
 ```
 
