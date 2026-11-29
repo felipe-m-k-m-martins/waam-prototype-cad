@@ -6,7 +6,7 @@ Undergraduate research at the Welding Research Laboratory (COEME/DAMEC), UTFPR, 
 
 ## What I designed
 
-- **Base plate**, **table support** and **substrate support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting (the substrate support files are not in this repository yet).
+- **Base plate** and **table support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting.
 - **Glass panel**: 425 × 350 × 5 mm, with five Ø10 mm holes.
 - **Final assembly**: the new parts placed on the existing motion system (linear guides, 20 mm lead screws and NEMA 34 motors).
 
