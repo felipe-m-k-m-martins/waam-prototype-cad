@@ -4,11 +4,14 @@
 
 Undergraduate research at the Welding Research Laboratory (COEME/DAMEC), UTFPR, on a wire arc additive manufacturing (WAAM) prototype (August 2025 to July 2026). The motion system of the machine already existed in the laboratory. My part was the CAD of the adaptations needed to turn it into a WAAM station and their integration with that existing system.
 
+Besides the CAD, I designed the electrical and electronic architecture of the prototype: the drives for the NEMA 34 motors, the power supply, the limit switches and the interface with the welding power source, all controlled by an Arduino Mega with a RAMPS shield. It stayed at the design stage and was not implemented on the machine.
+
 ## What I designed
 
 - **Base plate**, **table support** and **substrate support**: 6 mm ABNT 1020 steel plates, with manufacturing drawings and flat patterns (DXF) for cutting.
 - **Glass panel**: 425 × 350 × 5 mm, with five Ø10 mm holes, placed on the table support.
 - **Top plate**: 750 × 750 mm, with a central opening and two slots (flat pattern).
+- **Electrical and electronic architecture** (design stage, not implemented): NEMA 34 drives, power supply, limit switches and interface with the welding power source, controlled by an Arduino Mega with a RAMPS shield. There are no drawings of it in this repository.
 - **Final assembly** of a machine of about 600 × 600 × 1500 mm with a 400 × 400 × 400 mm work volume: the new parts placed on the existing motion system (linear guides, 20 mm ball screws and NEMA 34 motors).
 
 The steel drawings use general tolerances to ABNT NBR ISO 2768 class mk and surface roughness N7 (ABNT NBR ISO 1302), in first angle projection.
